@@ -2,7 +2,7 @@
 
 3D printed fan shroud for the Intel Gaudi2 HL-225H (OAM) with its stock heatsink. Two 120 mm fans in push-pull.
 
-![](images/hero.png)
+![](images/cooler_assembly.png)
 
 ## Files
 
